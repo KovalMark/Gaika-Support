@@ -8,6 +8,7 @@
 | Контакты | [contacts.md](contacts.md) |
 | Гараж и история ТО | [faq.md](faq.md) |
 | ГайкаAI | [gaika-ai.md](gaika-ai.md) |
+| Политика конфиденциальности | [privacy.md](privacy.md) |
 
 ## Как редактировать
 
